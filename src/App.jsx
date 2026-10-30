@@ -19,8 +19,8 @@ const MAPS_EMBED =
   "&z=16&output=embed";
 
 const FOTOS = {
-  tienda: "/FrentePapeleria.jpeg",     
-  historia: "/PapeDentro.jpeg",
+  tienda: "/marcas/FrentePapeleria.jpeg",
+  historia: "/marcas/PapeDentro.jpeg",
 };
 
 const wa = (texto) =>
@@ -45,9 +45,9 @@ const CATEGORIAS = [
 ];
 
 const MARCAS = [
-  { nombre: "BIC", logo: "/marcas/bic.png" },
-  { nombre: "Crayola", logo: "/marcas/crayola.png" },
-  { nombre: "Prismacolor", logo: "/marcas/prismacolor.png" },
+  { nombre: "BIC", logo: "/marcas/Plumas bic.jpeg" },
+  { nombre: "Crayola", logo: "/marcas/Crayolas12.jpeg" },
+  { nombre: "Prismacolor", logo: "/marcas/Colores prismas 12.jpeg" },
 ];
 
 const PRODUCTOS = [
@@ -59,7 +59,7 @@ const PRODUCTOS = [
     nombre: "Cuadernos Profesionales",
     desc: "Tenemos cuadernos profesionales de todas las marcas. Elige el tipo de hoja: cuadro chico, cuadro grande, raya o blancos.",
     estado: "Surtido Inmediato",
-    img: "/Cuadernos.jpeg",
+    img: "/marcas/Cuadernos.jpeg",
     opcionesTitulo: "Tipo de hoja",
     opciones: ["Cuadro chico", "Cuadro grande", "Raya", "Blancos"]
   },
@@ -71,7 +71,7 @@ const PRODUCTOS = [
     nombre: "Plumas BIC (paquete de un solo color)",
     desc: "Paquetes de plumas BIC de un solo color. Elige azul, negro o rojo.",
     estado: "Disponible en tienda",
-    img: "/Plumas bic.jpeg",
+    img: "/marcas/Plumas bic.jpeg",
     opcionesTitulo: "Color",
     opciones: ["Azul", "Negro", "Rojo"]
   },
@@ -83,7 +83,7 @@ const PRODUCTOS = [
     nombre: "Plumas BIC (paquete de colores mixtos)",
     desc: "Paquetes de plumas BIC con colores mixtos.",
     estado: "Disponible en tienda",
-    img: "/PLumascoloresbic.jpeg"
+    img: "/marcas/PLumascoloresbic.jpeg"
   },
   {
     id: 4,
@@ -93,7 +93,7 @@ const PRODUCTOS = [
     nombre: "Colores Prismacolor",
     desc: "Cajas de colores Prismacolor. Elige la presentación de 12 o de 24 colores.",
     estado: "Surtido Inmediato",
-    img: "/Colores prismas 12.jpeg",
+    img: "/marcas/Colores prismas 12.jpeg",
     opcionesTitulo: "Presentación",
     opciones: ["12 colores", "24 colores"]
   },
@@ -105,7 +105,7 @@ const PRODUCTOS = [
     nombre: "Crayola",
     desc: "Cajas de colores Crayola. Elige la presentación de 12 o de 24 crayolas.",
     estado: "Surtido Inmediato",
-    img: "Crayolas12.jpeg",
+    img: "/marcas/Crayolas12.jpeg",
     opcionesTitulo: "Presentación",
     opciones: ["12 crayolas", "24 crayolas"]
   }
