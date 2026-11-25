@@ -206,25 +206,7 @@ section.wrap {
   color: var(--naranja);
 }
 
-/* ===== Barra Superior & Navegación ===== */
-.topbar {
-  background: var(--azul);
-  color: #fff;
-  font-size: 11.5px;
-}
-
-.topbar-in {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 9px 0;
-  flex-wrap: wrap;
-}
-
-.topbar a:hover {
-  text-decoration: underline;
-}
-
+/* ===== Navegación ===== */
 .nav {
   position: sticky;
   top: 0;
@@ -239,6 +221,10 @@ section.wrap {
   gap: 18px;
   padding: 10px 0;
   position: relative;
+}
+
+.nav-in > .btn-borde {
+  white-space: nowrap;
 }
 
 .logo {
@@ -447,25 +433,6 @@ section.wrap {
   flex-wrap: wrap;
 }
 
-.stats {
-  display: flex;
-  gap: 34px;
-  margin-top: 26px;
-  padding-top: 18px;
-  border-top: 1px solid var(--borde);
-}
-
-.stats b {
-  display: block;
-  font-size: 21px;
-  color: var(--azul);
-}
-
-.stats span {
-  font-size: 11.5px;
-  color: var(--suave);
-}
-
 .hero-foto {
   background: #fff;
   border-radius: 16px;
@@ -484,17 +451,13 @@ section.wrap {
 }
 
 .foto-pie {
-  position: absolute;
-  left: 18px;
-  right: 18px;
-  bottom: 18px;
   background: #fff;
   border-radius: 10px;
+  margin: 6px 10px 10px;
   padding: 11px 14px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, .12);
 }
 
 .foto-pie small {
@@ -1449,7 +1412,7 @@ cite {
   .promo h2, .rapido h2 {
     font-size: 23px;
   }
-  .topbar-hide, .pill {
+  .pill {
     display: none;
   }
   .foot-grid {

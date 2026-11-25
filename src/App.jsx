@@ -5,14 +5,12 @@ const WHATSAPP = "525648222903";
 const FACEBOOK = "https://www.facebook.com/share/1c2fbPmC18/";
 
 
-const DIRECCION = "Calle Principal #21, Colonia Centro, Ciudad de México, México";
+const DIRECCION = "Cenegal 21, Colonia Atlanta, 54740 Cuautitlán Izcalli, Estado de México";
 
 
-const DIRECCION_MAPA = "Papelería Denhil, Calle Principal 21, Ciudad de México";
+const DIRECCION_MAPA = "Papelería DENHILL, Cenegal 21, Atlanta, 54740 Cuautitlán Izcalli, México";
 
-const MAPS =
-  "https://www.google.com/maps/search/?api=1&query=" +
-  encodeURIComponent(DIRECCION_MAPA);
+const MAPS = "https://maps.app.goo.gl/kKP5spr5NJhgaduRA";
 const MAPS_EMBED =
   "https://www.google.com/maps?q=" +
   encodeURIComponent(DIRECCION_MAPA) +
@@ -31,7 +29,6 @@ const NAV = [
   ["catalogo", "Catálogo"],
   ["servicios", "Servicios"],
   ["promociones", "Promociones"],
-  ["nosotros", "Nosotros"],
   ["contacto", "Contacto"],
 ];
 
@@ -148,6 +145,9 @@ export default function App() {
   const [abierto, setAbierto] = useState(estaAbierto(new Date()));
   const [mostrarArriba, setMostrarArriba] = useState(false);
   const [verSug, setVerSug] = useState(false);
+  const [vistaHistoria] = useState(
+    () => new URLSearchParams(window.location.search).get("vista") === "historia"
+  );
 
   /* ================= 🛒 CARRITO ================= */
   const [carrito, setCarrito] = useState(() => {
@@ -266,21 +266,57 @@ export default function App() {
 
   const buscando = busqueda.trim() !== "";
 
+  if (vistaHistoria) {
+    return (
+      <div className="app">
+        <header className="nav">
+          <div className="wrap nav-in">
+            <button className="logo" onClick={() => { window.location.href = window.location.pathname; }}>
+              <span className="logo-ico">📖</span>
+              <span>
+                <b>Papelería Denhil</b>
+                <small>UN MUNDO DE TODO</small>
+              </span>
+            </button>
+            <a className="btn btn-borde" href={window.location.pathname}>← Volver a la tienda</a>
+          </div>
+        </header>
+
+        <section id="nosotros" className="wrap historia">
+          <div>
+            <span className="chip chip-azul">♡ Corazón, familia y esfuerzo</span>
+            <h2>Nuestra Historia: El sueño de crear un hogar para tus proyectos</h2>
+            <p>
+              Todo comenzó con la entrega y dedicación de su fundadora, quien con paciencia y maestría elaboraba forros artesanales
+              cosidos a mano para cuadernos escolares. Con cada libreta forrada con esmero, nació el compromiso de acompañar a
+              padres de familia, estudiantes y maestros en cada ciclo educativo.
+            </p>
+            <p>
+              Hoy, Papelería Denhil sigue siendo ese espacio cercano donde no eres un número de orden, sino un vecino al que
+              escuchamos y ayudamos a encontrar exactamente lo que necesita.
+            </p>
+            <div className="valores">
+              <div>🤝<b>Trato Amable</b><small>Atención con paciencia</small></div>
+              <div>👥<b>Vocación</b><small>Compromiso genuino</small></div>
+              <div>🏘️<b>Comunidad</b><small>Impulso a la zona local</small></div>
+            </div>
+          </div>
+          <div className="historia-foto">
+            <div className="foto" style={FOTOS.historia ? { backgroundImage: `url("${encodeURI(FOTOS.historia)}")` } : undefined}>
+              {!FOTOS.historia && <span>📚</span>}
+            </div>
+            <blockquote>
+              “Desde el primer cuaderno forrado a mano, nuestro compromiso siempre ha sido servir a cada familia con esmero.”
+              <cite>— Familia Denhil</cite>
+            </blockquote>
+          </div>
+        </section>
+      </div>
+    );
+  }
+
   return (
     <div className="app">
-      {/* Barra superior */}
-      <div className="topbar">
-        <div className="wrap topbar-in">
-          <span>💳 Aceptamos efectivo, tarjetas de débito/crédito y vales de despensa</span>
-          <span className="topbar-hide">🕗 Lun - Sáb: 8:00 AM - 8:30 PM | Dom: 9:00 AM - 3:00 PM</span>
-          <span>
-            <a href={wa("Hola, quiero información.")} target="_blank" rel="noreferrer">WhatsApp Tienda Directo</a>
-            {" | "}
-            <a href={FACEBOOK} target="_blank" rel="noreferrer">Facebook Oficial</a>
-          </span>
-        </div>
-      </div>
-
       {/* Navegación */}
       <header className="nav">
         <div className="wrap nav-in">
@@ -342,6 +378,9 @@ export default function App() {
           <a className="btn btn-azul" href={wa("Hola, quiero cotizar.")} target="_blank" rel="noreferrer">
             💬 Cotizar por WhatsApp
           </a>
+          <a className="btn btn-borde" href="?vista=historia">
+            ♡ Nuestra historia
+          </a>
           {/* 🛒 Botón del carrito */}
           <button className="btn-carrito" onClick={() => setCarritoAbierto(true)} aria-label="Abrir carrito">
             🛒<span className="carrito-txt"> Carrito</span>
@@ -371,11 +410,6 @@ export default function App() {
               <button className="btn btn-azul" onClick={() => irA("catalogo")}>📖 Explorar Catálogo</button>
               <button className="btn btn-borde" onClick={() => irA("imprimir")}>🖨️ Enviar archivos a imprimir</button>
             </div>
-            <div className="stats">
-              <div><b>+15 Años</b><span>De servicio comunitario</span></div>
-              <div><b>100%</b><span>Atención personalizada</span></div>
-              <div><b>+3,000</b><span>Artículos en surtido</span></div>
-            </div>
           </div>
           <div className="hero-foto">
             {/* 📷 FOTO DE LA TIENDA: se cambia en FOTOS.tienda (arriba del archivo) */}
@@ -384,7 +418,6 @@ export default function App() {
             </div>
             <div className="foto-pie">
               <div><b>Tienda Física Activa</b><small>Mostrador y atención directa</small></div>
-              <span className={`estado ${abierto ? "si" : "no"}`}>{abierto ? "Abierto Hoy" : "Cerrado ahora"}</span>
             </div>
           </div>
         </div>
@@ -401,38 +434,6 @@ export default function App() {
           <a className="btn btn-amarillo" href={wa("Hola, quiero aprovechar la promoción del sexto producto al 50%.")} target="_blank" rel="noreferrer">
             🏷️ Aprovechar oferta vía WhatsApp
           </a>
-        </div>
-      </section>
-
-      {/* Historia */}
-      <section id="nosotros" className="wrap historia">
-        <div>
-          <span className="chip chip-azul">♡ Corazón, familia y esfuerzo</span>
-          <h2>Nuestra Historia: El sueño de crear un hogar para tus proyectos</h2>
-          <p>
-            Todo comenzó con la entrega y dedicación de su fundadora, quien con paciencia y maestría elaboraba forros artesanales
-            cosidos a mano para cuadernos escolares. Con cada libreta forrada con esmero, nació el compromiso de acompañar a
-            padres de familia, estudiantes y maestros en cada ciclo educativo.
-          </p>
-          <p>
-            Hoy, Papelería Denhil sigue siendo ese espacio cercano donde no eres un número de orden, sino un vecino al que
-            escuchamos y ayudamos a encontrar exactamente lo que necesita.
-          </p>
-          <div className="valores">
-            <div>🤝<b>Trato Amable</b><small>Atención con paciencia</small></div>
-            <div>👥<b>Vocación</b><small>Compromiso genuino</small></div>
-            <div>🏘️<b>Comunidad</b><small>Impulso a la zona local</small></div>
-          </div>
-        </div>
-        <div className="historia-foto">
-          {/* 📷 FOTO DE LA HISTORIA: se cambia en FOTOS.historia (arriba del archivo) */}
-          <div className="foto" style={FOTOS.historia ? { backgroundImage: `url("${encodeURI(FOTOS.historia)}")` } : undefined}>
-            {!FOTOS.historia && <span>📚</span>}
-          </div>
-          <blockquote>
-            “Desde el primer cuaderno forrado a mano, nuestro compromiso siempre ha sido servir a cada familia con esmero.”
-            <cite>— Familia Denhil</cite>
-          </blockquote>
         </div>
       </section>
 
@@ -627,6 +628,16 @@ export default function App() {
                 </span>
               </div>
             </div>
+            <div className="caja">
+              <span className="ico-sq">💬</span>
+              <div>
+                <h4>Contacto por WhatsApp</h4>
+                <p>Escríbenos para consultas, pedidos y cotizaciones.</p>
+                <a className="btn btn-azul" href={wa("Hola, quiero comunicarme con Papelería Denhil.")} target="_blank" rel="noreferrer">
+                  Enviar mensaje
+                </a>
+              </div>
+            </div>
             <div className="caja fb">
               <div>
                 <h4>🌐 Comunidad en Facebook</h4>
@@ -670,7 +681,7 @@ export default function App() {
           </div>
           <div>
             <h4>Conócenos</h4>
-            <button onClick={() => irA("nosotros")}>Historia Denhil</button>
+            <a href="?vista=historia">Historia Denhil</a>
             <button onClick={() => irA("contacto")}>Ubicación y Horarios</button>
             <button onClick={() => alert("Aviso de privacidad: aquí puedes agregar tu texto o enlazar a tu documento.")}>Aviso de Privacidad</button>
           </div>
