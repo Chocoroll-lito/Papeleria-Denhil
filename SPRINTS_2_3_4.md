@@ -90,6 +90,12 @@ Este documento reúne la evolución registrada del sitio de Papelería Denhil de
 - Se quitó **Cotizar por WhatsApp** de la navegación superior. Se mantuvieron los botones de WhatsApp que tienen una función contextual dentro de Inicio, Productos, Servicios y Contacto.
 - Se redujo el ancho visual de las secciones y se añadieron márgenes entre ellas, también en Inicio e Historia; se ajustaron rellenos y márgenes en pantallas pequeñas.
 
+### Corrección del encabezado en móviles
+
+- Se detectó un error de diseño en teléfonos: el enlace **Nuestra historia**, el botón del carrito y el menú de tres barras se salían del encabezado porque logo, buscador y controles competían por el espacio de una sola fila.
+- Se reorganizó el encabezado móvil en dos filas: logo y controles compactos arriba, buscador a todo el ancho abajo.
+- En pantallas de hasta 760 px, los botones de historia y carrito muestran solo sus iconos para evitar el desbordamiento; conservan sus nombres accesibles. El botón del menú también usa un espacio fijo para alinearse con los demás controles.
+
 ## Sprint 6: catálogo, filtros y experiencia de productos
 
 ### Catálogo de Productos
@@ -144,7 +150,7 @@ Este documento reúne la evolución registrada del sitio de Papelería Denhil de
 - Catálogo con 20 productos, categorías, búsqueda, presentaciones, imágenes locales, carrito persistente y pedido preparado para WhatsApp.
 - Datos de ubicación, horarios y configuración reutilizable centralizados.
 - Código organizado por páginas y datos en `src/data/`, sin una carpeta adicional de utilidades compartidas.
-- Interfaz con paleta amarilla y azul, superficies claras, navegación simplificada y diseño adaptable.
+- Interfaz con paleta amarilla y azul, superficies claras, navegación simplificada y encabezado adaptable a móviles.
 
 ## Archivos y áreas principales
 
@@ -164,6 +170,7 @@ Este documento reúne la evolución registrada del sitio de Papelería Denhil de
 - En los cambios visuales del Sprint 5 se volvieron a ejecutar `npm run lint` y `npm run build`.
 - Para las mejoras de catálogo del Sprint 6 se confirmó la compilación con `npm run build`.
 - En la revisión actual `npm run lint`, `npm run build` y `git diff --check` finalizaron correctamente; además, se comprobaron las rutas de imágenes de los 20 productos.
+- Para corregir el desbordamiento del encabezado en teléfonos, `npm run lint`, `npm run build` y `git diff --check` finalizaron correctamente.
 - No se añadieron pruebas automatizadas; las verificaciones registradas fueron principalmente lint, compilación y comprobaciones puntuales de datos y rutas.
 
 ## Pruebas funcionales realizadas como usuario
@@ -204,5 +211,6 @@ La nota anterior de 77 productos ya no describe el catálogo actual. La revisió
 
 - El historial del repositorio comienza el **29 de octubre de 2026** con la base del proyecto y registra los ajustes de la primera versión.
 - El **25 de noviembre de 2026**, los cambios de ubicación y reorganización de contacto de los Sprints 2 y 3 se guardaron en el commit `a9f98a9`, con el mensaje: `Sprint 2 y 3, correccion de ubicacion y recomposicion de datos`.
-- La organización del Sprint 4 y los cambios posteriores de interfaz y catálogo quedaron en la copia de trabajo y no aparecen en commits posteriores al `a9f98a9` en el historial consultado.
-- Este informe se actualizó para incluir la organización de datos, la asignación de fotografías y el campo de tema de Monografías verificados el **26 de noviembre de 2026**.
+- La organización del Sprint 4 y los cambios de interfaz y catálogo se guardaron el **26 de noviembre de 2026** en el commit `5ca4e89` (`Sprints 4-6: organización, interfaz y catálogo`).
+- La configuración de publicación en Netlify se guardó ese mismo día en el commit `9a448b3` (`Add Netlify deployment configuration`).
+- Este informe incluye la organización de datos, la asignación de fotografías, el campo de tema de Monografías y la corrección documentada del desbordamiento del encabezado móvil.

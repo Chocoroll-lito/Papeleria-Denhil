@@ -273,8 +273,8 @@ export default function App() {
             )}
           </div>
 
-          <a className="btn btn-borde" href="?vista=historia">
-            ♡ Nuestra historia
+          <a className="btn btn-borde" href="?vista=historia" aria-label="Nuestra historia">
+            ♡<span className="historia-txt"> Nuestra historia</span>
           </a>
           {/* 🛒 Botón del carrito */}
           <button className="btn-carrito" onClick={() => setCarritoAbierto(true)} aria-label="Abrir carrito">
