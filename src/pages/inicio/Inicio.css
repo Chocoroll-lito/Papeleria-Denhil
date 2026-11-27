@@ -19,7 +19,7 @@
 }
 
 .hero h1 span {
-  color: var(--azul-2);
+  color: var(--naranja);
 }
 
 .lead {
@@ -58,7 +58,7 @@
   background: #fff;
   border-radius: 16px;
   padding: 6px;
-  box-shadow: 0 14px 34px rgba(29, 78, 216, .16);
+  box-shadow: 0 14px 34px rgba(31, 58, 138, .16);
   position: relative;
 }
 

@@ -19,7 +19,7 @@
   scroll-padding: 4px;
   padding: 4px 34px 14px;
   scrollbar-width: thin;
-  scrollbar-color: var(--azul) #f1df91;
+  scrollbar-color: var(--azul) var(--borde);
 }
 
 .catalogo-card {
@@ -43,7 +43,7 @@
   scroll-snap-align: start;
   border: 2px dashed var(--azul);
   border-radius: 12px;
-  background: linear-gradient(145deg, #fff 0%, #fff8d8 100%);
+  background: linear-gradient(145deg, #fff 0%, var(--fondo) 100%);
   padding: 28px 22px;
   display: flex;
   flex-direction: column;
@@ -51,7 +51,7 @@
   justify-content: center;
   text-align: center;
   gap: 12px;
-  box-shadow: 0 8px 18px rgba(29, 78, 216, .08);
+  box-shadow: 0 8px 18px rgba(31, 58, 138, .08);
 }
 
 .catalogo-final-icono {
@@ -60,7 +60,7 @@
   width: 72px;
   height: 72px;
   border-radius: 50%;
-  background: #fff1b8;
+  background: var(--naranja-suave);
   font-size: 34px;
 }
 
@@ -93,7 +93,7 @@
   color: #fff;
   font-size: 28px;
   line-height: 34px;
-  box-shadow: 0 8px 18px rgba(29, 78, 216, .22);
+  box-shadow: 0 8px 18px rgba(31, 58, 138, .22);
 }
 
 .carrusel-prev {
@@ -116,9 +116,9 @@
 .opcion select {
   width: 100%;
   min-height: 38px;
-  border: 1px solid #d8dfec;
+  border: 1px solid var(--control-borde);
   border-radius: 8px;
-  background: #f8fafc;
+  background: var(--control-fondo);
   color: var(--texto);
   padding: 8px 34px 8px 10px;
   font: inherit;
@@ -126,7 +126,7 @@
 }
 
 .opcion select:focus {
-  outline: 3px solid rgba(37, 99, 235, .16);
+  outline: 3px solid rgba(31, 58, 138, .16);
   border-color: var(--azul);
 }
 
@@ -142,16 +142,16 @@
 .campo-texto input {
   width: 100%;
   min-height: 38px;
-  border: 1px solid #d8dfec;
+  border: 1px solid var(--control-borde);
   border-radius: 8px;
-  background: #f8fafc;
+  background: var(--control-fondo);
   color: var(--texto);
   padding: 8px 10px;
   font: inherit;
 }
 
 .campo-texto input:focus {
-  outline: 3px solid rgba(37, 99, 235, .16);
+  outline: 3px solid rgba(31, 58, 138, .16);
   border-color: var(--azul);
 }
 
@@ -188,15 +188,15 @@
   width: 100%;
   margin: 20px 0 28px;
   padding: 12px 14px;
-  border: 2px solid #d8dfec;
+  border: 2px solid var(--control-borde);
   border-radius: 12px;
   background: #fff;
-  box-shadow: 0 8px 22px rgba(29, 78, 216, .08);
+  box-shadow: 0 8px 22px rgba(31, 58, 138, .08);
 }
 
 .buscador-catalogo:focus-within {
   border-color: var(--azul);
-  box-shadow: 0 8px 22px rgba(29, 78, 216, .14);
+  box-shadow: 0 8px 22px rgba(31, 58, 138, .14);
 }
 
 .buscador-catalogo input {
@@ -253,7 +253,7 @@
 }
 
 .tabs button {
-  background: #fff1b8;
+  background: var(--naranja-suave);
   color: var(--azul);
   font-weight: 600;
   font-size: 12.5px;
@@ -264,7 +264,7 @@
 }
 
 .tabs button:hover {
-  background: #f8df7b;
+  background: var(--naranja-palido);
 }
 
 .tabs button.on {
@@ -295,7 +295,7 @@
 
 .marcas em {
   font-style: normal;
-  background: #fff1b8;
+  background: var(--naranja-suave);
   color: var(--azul);
   padding: 4px 11px;
   border-radius: 6px;
@@ -319,7 +319,7 @@
   border: 1px solid var(--borde);
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 4px 12px rgba(29, 78, 216, .06);
+  box-shadow: 0 4px 12px rgba(31, 58, 138, .06);
   transition: transform .2s, box-shadow .2s;
   display: flex;
   flex-direction: column;
@@ -327,12 +327,12 @@
 
 .card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 24px rgba(29, 78, 216, .14);
+  box-shadow: 0 12px 24px rgba(31, 58, 138, .14);
 }
 
 .card-img {
   height: 130px;
-  background: linear-gradient(135deg, #fff1b8, #fff8d6);
+  background: linear-gradient(135deg, var(--naranja-suave), var(--fondo));
   display: grid;
   place-items: center;
   position: relative;

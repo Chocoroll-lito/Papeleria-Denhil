@@ -96,6 +96,13 @@ Este documento reúne la evolución registrada del sitio de Papelería Denhil de
 - Se reorganizó el encabezado móvil en dos filas: logo y controles compactos arriba, buscador a todo el ancho abajo.
 - En pantallas de hasta 760 px, los botones de historia y carrito muestran solo sus iconos para evitar el desbordamiento; conservan sus nombres accesibles. El botón del menú también usa un espacio fijo para alinearse con los demás controles.
 
+### Actualización de logo y paleta de la interfaz
+
+- Se incorporó `public/marcas/logoPape.jpeg` como logo en los encabezados de la tienda, Historia y Catálogo completo, y como favicon del sitio.
+- Se unificaron los estilos alrededor de los colores de marca: azul marino para navegación y texto destacado, naranja para acentos, y fondos crema cálidos.
+- La paleta se aplicó a las pestañas de Inicio, Productos y Contacto, a las secciones de Servicios y Promociones, y a las vistas de Historia y Catálogo completo; incluye encabezados, botones, filtros, tarjetas, campos y estados de foco.
+- Se conservaron los colores funcionales de estados y contacto, como disponibilidad, alertas y WhatsApp.
+
 ## Sprint 6: catálogo, filtros y experiencia de productos
 
 ### Catálogo de Productos
@@ -150,7 +157,7 @@ Este documento reúne la evolución registrada del sitio de Papelería Denhil de
 - Catálogo con 20 productos, categorías, búsqueda, presentaciones, imágenes locales, carrito persistente y pedido preparado para WhatsApp.
 - Datos de ubicación, horarios y configuración reutilizable centralizados.
 - Código organizado por páginas y datos en `src/data/`, sin una carpeta adicional de utilidades compartidas.
-- Interfaz con paleta amarilla y azul, superficies claras, navegación simplificada y encabezado adaptable a móviles.
+- Interfaz con paleta azul marino, naranja y crema, superficies claras, navegación simplificada y encabezado adaptable a móviles.
 
 ## Archivos y áreas principales
 
@@ -171,6 +178,7 @@ Este documento reúne la evolución registrada del sitio de Papelería Denhil de
 - Para las mejoras de catálogo del Sprint 6 se confirmó la compilación con `npm run build`.
 - En la revisión actual `npm run lint`, `npm run build` y `git diff --check` finalizaron correctamente; además, se comprobaron las rutas de imágenes de los 20 productos.
 - Para corregir el desbordamiento del encabezado en teléfonos, `npm run lint`, `npm run build` y `git diff --check` finalizaron correctamente.
+- Para actualizar el logo y la paleta, se revisaron las vistas de tienda, Historia y Catálogo completo en anchos de 320 px y 1280 px: los encabezados caben, no hay desbordamiento horizontal y el logo carga en todas. No se detectaron errores de consola ni errores de ejecución en el navegador; `npm run lint`, `npm run build` y `git diff --check` finalizaron correctamente.
 - No se añadieron pruebas automatizadas; las verificaciones registradas fueron principalmente lint, compilación y comprobaciones puntuales de datos y rutas.
 
 ## Pruebas funcionales realizadas como usuario
@@ -213,4 +221,5 @@ La nota anterior de 77 productos ya no describe el catálogo actual. La revisió
 - El **25 de noviembre de 2026**, los cambios de ubicación y reorganización de contacto de los Sprints 2 y 3 se guardaron en el commit `a9f98a9`, con el mensaje: `Sprint 2 y 3, correccion de ubicacion y recomposicion de datos`.
 - La organización del Sprint 4 y los cambios de interfaz y catálogo se guardaron el **26 de noviembre de 2026** en el commit `5ca4e89` (`Sprints 4-6: organización, interfaz y catálogo`).
 - La configuración de publicación en Netlify se guardó ese mismo día en el commit `9a448b3` (`Add Netlify deployment configuration`).
-- Este informe incluye la organización de datos, la asignación de fotografías, el campo de tema de Monografías y la corrección documentada del desbordamiento del encabezado móvil.
+- La actualización del logo institucional, la paleta azul marino/naranja/crema y las comprobaciones visuales de las vistas también se registran con fecha **26 de noviembre de 2026**.
+- Este informe incluye la organización de datos, la asignación de fotografías, el campo de tema de Monografías, la corrección documentada del desbordamiento móvil y la nueva identidad visual.

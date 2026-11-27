@@ -25,7 +25,7 @@
 }
 
 .caja.fb {
-  background: #fff1b8;
+  background: var(--naranja-suave);
   display: block;
 }
 

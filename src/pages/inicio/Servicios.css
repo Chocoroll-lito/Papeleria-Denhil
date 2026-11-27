@@ -26,7 +26,7 @@
 
 .card-plana:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 20px rgba(29, 78, 216, .1);
+  box-shadow: 0 10px 20px rgba(31, 58, 138, .1);
 }
 
 .card-plana p {
@@ -39,7 +39,7 @@
 }
 
 .rapido {
-  background: linear-gradient(120deg, #ffe994, #ffd85b);
+  background: linear-gradient(120deg, #ffd9b2, #ffbd70);
   border-radius: 16px;
   padding: 34px;
   display: grid;

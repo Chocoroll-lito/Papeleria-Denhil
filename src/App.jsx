@@ -170,9 +170,9 @@ export default function App() {
     return (
       <div className="app catalogo-completo">
         <header className="nav">
-          <div className="wrap nav-in catalogo-nav">
+          <div className="wrap nav-in catalogo-nav vista-nav">
             <button className="logo" onClick={() => { window.location.href = window.location.pathname; }}>
-              <span className="logo-ico">📖</span>
+              <img className="logo-ico" src="/marcas/logoPape.jpeg" alt="" />
               <span>
                 <b>Papelería Denhil</b>
                 <small>CATÁLOGO COMPLETO</small>
@@ -197,9 +197,9 @@ export default function App() {
     return (
       <div className="app">
         <header className="nav">
-          <div className="wrap nav-in">
+          <div className="wrap nav-in vista-nav">
             <button className="logo" onClick={() => { window.location.href = window.location.pathname; }}>
-              <span className="logo-ico">📖</span>
+              <img className="logo-ico" src="/marcas/logoPape.jpeg" alt="" />
               <span>
                 <b>Papelería Denhil</b>
                 <small>UN MUNDO DE TODO</small>
@@ -217,9 +217,9 @@ export default function App() {
     <div className="app">
       {/* Navegación */}
       <header className="nav">
-        <div className="wrap nav-in">
+        <div className="wrap nav-in main-nav">
           <button className="logo" onClick={() => irA("inicio")}>
-            <span className="logo-ico">📖</span>
+            <img className="logo-ico" src="/marcas/logoPape.jpeg" alt="" />
             <span>
               <b>Papelería Denhil</b>
               <small>UN MUNDO DE TODO</small>
@@ -273,7 +273,7 @@ export default function App() {
             )}
           </div>
 
-          <a className="btn btn-borde" href="?vista=historia" aria-label="Nuestra historia">
+          <a className="btn btn-borde btn-historia" href="?vista=historia" aria-label="Nuestra historia">
             ♡<span className="historia-txt"> Nuestra historia</span>
           </a>
           {/* 🛒 Botón del carrito */}

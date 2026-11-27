@@ -4,8 +4,8 @@
   font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
   line-height: 1.5;
   font-weight: 400;
-  color: #273044;
-  background: #fff3bd;
+  color: var(--texto);
+  background: var(--fondo);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -20,7 +20,7 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  background: #fff3bd;
+  background: var(--fondo);
 }
 
 img {
