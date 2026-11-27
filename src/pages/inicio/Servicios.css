@@ -1,0 +1,110 @@
+.temporadas {
+  background: var(--fondo-seccion);
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  padding: 26px;
+}
+
+.temporadas h2 {
+  font-size: 22px;
+}
+
+.temporadas .grid3 {
+  margin-top: 18px;
+}
+
+.card-plana {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.card-plana:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(29, 78, 216, .1);
+}
+
+.card-plana p {
+  font-size: 12px;
+  flex: 1;
+}
+
+#servicios .sub {
+  margin-bottom: 22px;
+}
+
+.rapido {
+  background: linear-gradient(120deg, #ffe994, #ffd85b);
+  border-radius: 16px;
+  padding: 34px;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 34px;
+  align-items: center;
+}
+
+.rapido h2 {
+  color: var(--azul);
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.rapido p {
+  color: var(--texto);
+  margin-bottom: 18px;
+}
+
+.como {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.como ol {
+  list-style: none;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.como li {
+  display: flex;
+  gap: 10px;
+  font-size: 12.5px;
+  color: var(--suave);
+  align-items: flex-start;
+}
+
+.como li b {
+  background: var(--azul);
+  color: #fff;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 960px) {
+  .rapido {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .rapido {
+    padding: 24px 18px;
+  }
+
+  .rapido h2 {
+    font-size: 23px;
+  }
+}

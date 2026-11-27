@@ -1,0 +1,97 @@
+.hero {
+  width: min(1080px, 90%);
+  margin: 24px auto;
+  background: var(--fondo-seccion);
+  padding: 32px 28px;
+  border-radius: 16px;
+}
+
+.hero-in {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 46px;
+  margin-bottom: 14px;
+}
+
+.hero h1 span {
+  color: var(--azul-2);
+}
+
+.lead {
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.pagos {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.pagos b {
+  color: var(--azul);
+}
+
+.pagos span {
+  color: var(--suave);
+}
+
+.botones {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-foto {
+  background: #fff;
+  border-radius: 16px;
+  padding: 6px;
+  box-shadow: 0 14px 34px rgba(29, 78, 216, .16);
+  position: relative;
+}
+
+.foto-pie {
+  background: #fff;
+  border-radius: 10px;
+  margin: 6px 10px 10px;
+  padding: 11px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.foto-pie small {
+  display: block;
+  font-size: 11.5px;
+  color: var(--suave);
+}
+
+@media (max-width: 960px) {
+  .hero-in {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    width: 94%;
+    margin: 16px auto;
+    padding: 20px 16px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+}

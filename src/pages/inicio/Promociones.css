@@ -1,0 +1,27 @@
+.promo {
+  background: linear-gradient(120deg, #ffe994, #ffd85b);
+  border-radius: 16px;
+  padding: 34px 38px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.promo h2 {
+  color: var(--azul);
+  font-size: 29px;
+  max-width: 640px;
+  margin-bottom: 10px;
+}
+
+.promo p {
+  color: var(--texto);
+}
+
+@media (max-width: 600px) {
+  .promo h2 {
+    font-size: 23px;
+  }
+}
